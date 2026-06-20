@@ -1,0 +1,19 @@
+Title: Cryptography Algorithms Implementation
+
+Objective:
+To understand encryption and decryption using cryptographic techniques.
+
+Tools Used:
+Python
+Cryptography Library
+
+Methodology:
+1. Generate a secret key
+2. Accept user input
+3. Encrypt the message
+4. Display encrypted output
+5. Decrypt the message
+6. Verify the original message
+
+Result:
+Successfully implemented encryption and decryption using Fernet symmetric encryption.
